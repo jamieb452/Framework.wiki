@@ -354,12 +354,12 @@ Arma 3 Server
 | └ Addons
 └ @extDB3
 ```
-* After this copy the <b>life_server.pbo</b> to <b> @life_server > Addons folder</b> and the <b>Altis_Life.Altis.pbo</b> to the <b>MPMissions</b> folder.
+* After this copy the <b>life_server.pbo</b> to <b> @life_server > addons folder</b> and the <b>Altis_Life.Altis.pbo</b> to the <b>MPMissions</b> folder.
 * It should look like this:
 ```
 Arma 3 Server
 ├ @life_server
-| └ Addons
+| └ addons
 |   └ life_server.pbo
 ├ @extDB3
 | ├ addons
@@ -379,7 +379,7 @@ Arma 3 Server
 * Open the <b>extdb3-confi.ini</b> file (inside the <b>@extDB3 folder</b>)
 * Inside it, edit this:
 ```
-[Database]
+[altislife]
 IP = 127.0.0.1
 Port = 3306
 Username = changeme
