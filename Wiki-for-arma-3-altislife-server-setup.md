@@ -230,6 +230,8 @@ Obs2: The batch creates both config & basic CFGs in the root folder. Obs3: The R
 #### Linux Server
 This specific tutorial was written for Debian Jessie. Some command may vary depending on your Linux Distribution. The two most popular and recommended Distros are Debian and Ubuntu. This guide presumes you are using a remote connection, if not, simply execute the instructions locally.
 
+Note: make sure all files are case sensitive and without any caps as followed.
+
 <b>Requirements:</b>
 * MySQL Server
 * _(Optional)_ [PuTTY](http://www.putty.org/) for remote connections
@@ -388,7 +390,7 @@ Database = changeme
 ```
 to this:
 ```
-[Database]
+[altislife]
 IP = MyDatabaseIP
 Port = 3306
 Username = MyDatabaseLogin
